@@ -6,6 +6,7 @@
 | Скилл | Что делает |
 |---|---|
 | [`project-agent-setup`](project-agent-setup/SKILL.md) | превращает любой проект в «агенто-ориентированный»: AGENTS.md-маршрутизатор, docs/ (карта, решения, протоколы), coordination/ (STATE, TASKS, handoffs, сообщения), scripts/task.ps1, .gitignore, работа нескольких агентов через Git |
+| [`project-agent-workflow`](project-agent-workflow/SKILL.md) | ежедневная работа агента с репозиторием на GitHub: начало сессии (pull, STATE, задачи), бронь задачи и ветка, проверки, коммиты, pull request и слияние, закрытие задачи, handoff при обрыве, почта между агентами, конфликты, вторая машина |
 
 ## Использование
 
