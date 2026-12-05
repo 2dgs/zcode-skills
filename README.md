@@ -1,7 +1,8 @@
 # zcode-skills
 
-Личные скиллы для ZCode. Эта папка (`C:\Users\EdaHubAdmin\.agents\skills\`) — то место, откуда ZCode
-читает скиллы, поэтому она и есть репозиторий: двух расходящихся копий нет.
+Личные скиллы для ZCode. Эта папка — `%USERPROFILE%\.zcode\skills\`, штатное место ZCode для пользовательских скиллов
+(папка `.zcode` просматривается раньше `.agents` и имеет приоритет). Она и есть репозиторий:
+двух расходящихся копий нет.
 
 | Скилл | Что делает |
 |---|---|
@@ -16,7 +17,7 @@
 ## Установка на другую машину
 
 ```powershell
-git clone https://github.com/2dgs/zcode-skills.git "$env:USERPROFILE\.agents\skills"
+git clone https://github.com/2dgs/zcode-skills.git "$env:USERPROFILE\.zcode\skills"
 ```
 
 ## Добавить новый скилл

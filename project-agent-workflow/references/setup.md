@@ -65,9 +65,9 @@ git log --oneline -5
 
 ## 7. Скиллы на новой машине
 
-Скиллы лежат в отдельном репозитории (например `zcode-skills`) и ставятся клоном в папку, откуда ZCode
-читает скиллы:
+Скиллы лежат в отдельном репозитории (`zcode-skills`) и ставятся клоном в штатную папку ZCode для
+пользовательских скиллов `%USERPROFILE%\.zcode\skills` (ZCode читает также `.agents\skills`, но `.zcode` имеет приоритет):
 
 ```powershell
-git clone https://github.com/<логин>/zcode-skills.git "$env:USERPROFILE\.agents\skills"
+git clone https://github.com/<логин>/zcode-skills.git "$env:USERPROFILE\.zcode\skills"
 ```
