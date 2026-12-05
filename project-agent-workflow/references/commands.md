@@ -50,6 +50,13 @@ gh pr checks                       # если в репозитории есть
 gh pr merge T-002-outbox --merge --delete-branch
 ```
 
+Если рабочий каталог процесса отличается от папки проекта (запуск команд через другую оболочку/агента),
+`gh pr create --fill` не найдёт ветку — укажите всё явно:
+
+```powershell
+gh pr create --repo <логин>/<репозиторий> --head T-002-outbox --base main --title "T-002: …" --body "…"
+```
+
 Текст PR (заголовок = заголовок задачи, тело):
 
 ```markdown
