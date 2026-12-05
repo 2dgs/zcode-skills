@@ -26,13 +26,13 @@ scripts\dev-servers.ps1 -Action stop (только с согласования �
 Показать, что будет скопировано, ничего не меняя.
 
 .EXAMPLE
-scripts\adopt-state.ps1 -From C:\Users\EdaHubAdmin\Desktop\AGENT -WhatIf
+scripts\adopt-state.ps1 -From ..\<старая-папка-проекта> -WhatIf
 
 .EXAMPLE
-scripts\adopt-state.ps1 -From C:\Users\EdaHubAdmin\Desktop\AGENT
+scripts\adopt-state.ps1 -From ..\<старая-папка-проекта>
 #>
 param(
-    [string]$From = (Join-Path (Split-Path -Parent $PSScriptRoot) '..\AGENT'),
+    [string]$From = (Join-Path (Split-Path -Parent $PSScriptRoot) '..\<старая-папка-проекта>'),
     [switch]$WhatIf
 )
 $ErrorActionPreference = 'Stop'
